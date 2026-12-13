@@ -44,6 +44,6 @@ Para jugar, descarga el ZIP instalable de [Releases](https://github.com/Shodrem/
 
 ModuleManager and HarmonyKSP are required; the other integrations are optional. These are the current inspected compatibility targets, not promises for every newer version or every mod combination. Automated checks cover the relevant code/API and configuration paths; there is no new in-game validation of the full mod list. Install external mods separately; none is bundled.
 
-La release v0.2.0 amplía las conversaciones de la tripulación y corrige los salarios de turistas. Conserva las piezas, mejoras de servicios, Komfort, Deadly Mode y el arreglo BRP de v0.1.9. Consulta las [notas de la versión](RELEASE-v0.2.0.md) para instalación y límites de validación.
+Release v0.2.1 fixes optional DLL dependencies and Contract Configurator contract loading. See the [release notes](RELEASE-v0.2.1.md) for installation and validation limits.
 
 Las dependencias externas y sus licencias se detallan en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

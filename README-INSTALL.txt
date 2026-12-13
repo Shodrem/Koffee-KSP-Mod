@@ -1,10 +1,10 @@
-Koffee v0.2.0 — KSP 1.12.5
+Koffee v0.2.1 — KSP 1.12.5
 
 ## Installation
 
 Close KSP. Remove the previous `GameData/ShoAerospace/Koffee` folder, then copy this ZIP's `GameData` into KSP and replace `GameData/ShoAerospace/Lonapse/Koffee.tsv`. Keep your saves and third-party mods. Existing saves and vessels remain usable. Install only one KSPedia edition; the older optional Spanish guide is not updated.
 
-Download **Koffee-v0.2.0.zip** and its `.zip.sha256` checksum. GitHub's automatic source archives are for developers.
+Download **Koffee-v0.2.1.zip** and its `.zip.sha256` checksum. GitHub's automatic source archives are for developers.
 
 ## Mod compatibility
 

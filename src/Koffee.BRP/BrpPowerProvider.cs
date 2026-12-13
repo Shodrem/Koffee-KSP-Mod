@@ -7,7 +7,7 @@ using UnityEngine;
 using BrpConverter = BackgroundResourceProcessing.Core.ResourceConverter;
 
 [assembly: KSPAssemblyDependency("BackgroundResourceProcessing", 0, 3)]
-[assembly: KSPAssemblyDependency("Koffee", 1, 0)]
+[assembly: KSPAssemblyDependency("Koffee", 0, 2)]
 
 namespace ShoAerospace.Koffee.Brp
 {

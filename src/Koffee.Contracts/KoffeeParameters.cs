@@ -10,7 +10,7 @@ using ShoAerospace.Koffee;
 using UnityEngine;
 
 [assembly: KSPAssemblyDependency("ContractConfigurator", 2, 0)]
-[assembly: KSPAssemblyDependency("Koffee", 1, 0)]
+[assembly: KSPAssemblyDependency("Koffee", 0, 2)]
 
 namespace ShoAerospace.Koffee.Contracts
 {
